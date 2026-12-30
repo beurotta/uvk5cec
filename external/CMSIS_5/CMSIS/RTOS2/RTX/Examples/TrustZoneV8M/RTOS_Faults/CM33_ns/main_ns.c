@@ -26,9 +26,9 @@
 #include "RTE_Components.h"
 #include CMSIS_device_header
 
-#include "..\CM33_s\interface.h"        // Interface API
-#include "..\CM33_s\IncidentLog_s.h"
-#include "..\CM33_s\SysTick_s.h"
+#include "../CM33_s/interface.h"        // Interface API
+#include "../CM33_s/IncidentLog_s.h"
+#include "../CM33_s/SysTick_s.h"
 #include "cmsis_os2.h"                  // ARM::CMSIS:RTOS2:Keil RTX5
 
 static osStatus_t Status;

@@ -23,7 +23,7 @@
  *    Initial Release
  *---------------------------------------------------------------------------*/
 
-#include "..\CM33_s\interface.h"        // Interface API
+#include "../CM33_s/interface.h"        // Interface API
 #include "cmsis_os2.h"                  // ARM::CMSIS:RTOS2:Keil RTX5
 
 static osStatus_t Status;
